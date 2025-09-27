@@ -1,0 +1,13 @@
+# Ignore local DB and exports
+data/*.db
+exports/
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+venv/
+
+# IDE/editor
+.vscode/
+*.swp
